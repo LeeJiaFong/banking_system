@@ -22,8 +22,8 @@ public class Account {
         return balance; 
     }
 
-    @Override
-    public String toString() {
+    @Override // For easy printing of account details.
+    public String toString() { 
         return String.format("Account [No: %d, Holder: %s, Balance: $%.2f]",
                              accountNumber, accountHolder, balance);
     }
